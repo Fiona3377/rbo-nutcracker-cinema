@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Nutcracker, Closer Than Ever | RBO Cinema</title>
+    <!-- 引入 RBO 風格的優雅字體 -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 聖誕音樂播放器 (固定在右下角) -->
+    <audio id="bg-music" loop>
+        <!-- 這裡使用公開的胡桃鉗經典配樂《糖梅仙子之舞》，你可以替換成自己的 MP3 連結 -->
+        <source src="https://archive.org/download/TchaikovskyTheNutcrackerOp.71A/03ActISceneIINo.14DanceOfTheSugarPlumFairy.mp3" type="audio/mpeg">
+    </audio>
+    <button id="music-toggle" title="開啟/關閉聖誕旋律">
+        <span id="music-icon">🎵</span>
+    </button>
+
+    <!-- 雪花動畫背景 (純 CSS 製作) -->
+    <div class="snowflakes" aria-hidden="true">
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+    </div>
+
+    <!-- Hero Section: 慢速動態 Banner -->
+    <header class="hero">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <!-- 請將此連結替換為 RBO 官方提供的《胡桃夾子》精華影片 -->
+            <source src="https://cdn.pixabay.com/video/2023/11/20/189646-886853562_large.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+            <p class="subtitle">RBO Cinema Presents</p>
+            <h1 class="title">The Nutcracker</h1>
+            <h2 class="title-small">Closer Than Ever</h2>
+            <p class="slogan">See it closer. Feel the wonder. Book it sooner.</p>
+            <a href="#find-screening" class="btn-primary">Find a screening near you</a>
+        </div>
+    </header>
+
+    <!-- Section 1: 核心訊息 (無需前往倫敦) -->
+    <section class="section about reveal">
+        <div class="container">
+            <h2 class="section-title">Experience the Magic, <br><span>Closer to Home.</span></h2>
+            <p class="section-text">
+                無需專程前往倫敦 Covent Garden，現在你可以在家附近的影院，感受《胡桃夾子》的聖誕童話氛圍與 RBO 的舞台魅力。
+                我們將經典芭蕾搬上大銀幕，讓非倫敦地區的觀眾也能輕鬆參與這場節日盛宴。
+            </p>
+        </div>
+    </section>
+
+    <!-- Section 2: 30秒了解 & 幕後花絮 -->
+    <section class="section experience reveal">
+        <div class="container grid-2">
+            <div class="text-block">
+                <h3>Your First Nutcracker in 30 Seconds</h3>
+                <p>不熟悉劇情？別擔心。透過經典的舞段與音樂，快速進入胡桃夾子的奇幻世界。無論是與家人共度，還是與朋友相約，這都是聖誕節最完美的儀式感。</p>
+                <a href="#" class="btn-secondary">Watch the Story</a>
+            </div>
+            <div class="text-block">
+                <h3>Behind the Scenes</h3>
+                <p>探索服裝與造型設計、舞台布景的細節，以及演員們的彩排花絮。在影院的大銀幕上，你將看見比現場更清晰的幕後故事與精湛技藝。</p>
+                <a href="#" class="btn-secondary">Explore BTS</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: 尋找附近影院 (CTA) -->
+    <section id="find-screening" class="section find-screening reveal">
+        <div class="container">
+            <h2 class="section-title">Find Your Local Screening</h2>
+            <p class="section-text">輸入你的城市或郵遞區號，尋找附近正在放映《胡桃夾子》的影院。</p>
+            <div class="search-box">
+                <input type="text" placeholder="Enter City or Postcode...">
+                <button class="btn-primary">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: UGC 與抽獎活動 -->
+    <section class="section ugc reveal">
+        <div class="container">
+            <h2 class="section-title">#NutcrackerNearYou</h2>
+            <p class="section-text">
+                觀影後，在 Instagram 或 TikTok 分享你的照片、短影音或觀後感，並標記 <strong>#NutcrackerNearYou</strong>。
+                <br><br>
+                <span class="highlight">🎁 聖誕特別抽獎：</span><br>
+                參與分享即有機會獲得<strong>前往倫敦觀看一場自選 RBO 現場演出的門票</strong>！讓我們看見你的聖誕奇蹟。
+            </p>
+            <div class="social-links">
+                <a href="#" class="btn-social">Share on Instagram</a>
+                <a href="#" class="btn-social">Share on TikTok</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Royal Ballet and Opera. All rights reserved.</p>
+            <p class="footer-links">
+                <a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a> | <a href="#">Contact Us</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
